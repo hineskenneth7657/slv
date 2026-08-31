@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>快播怎么_体育赛事直播_高清在线观看</title>
+    <meta name="description" content="快播怎么是专业体育赛事直播平台，提供NBA直播、足球直播、CBA直播等全球热门赛事高清在线观看服务。平台拥有实时比分更新、专业解说团队、多视角切换核心功能，带给您身临其境的极致观赛体验。立即访问直播间，精彩赛事不容错过！">
+    <meta name="keywords" content="快播怎么,CCTV5直播,体育直播,在线直播,赛事直播,NBA直播,足球直播">
+    <!-- 爬虫索引标签与统计代码 -->
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <style>
+        /* ===== 全局变量 ===== */
+        :root {
+            --primary: #4f8ff7;
+            --primary-dark: #2b5db3;
+            --accent: #f5a623;
+            --bg-deep: #0c1526;
+            --bg-card: rgba(255, 255, 255, 0.055);
+            --bg-card-hover: rgba(255, 255, 255, 0.09);
+            --text-main: #e2e8f0;
+            --text-sub: #94a3b8;
+            --border-light: rgba(255, 255, 255, 0.08);
+            --radius-adv: 70px;
+            --radius-card: 24px;
+            --font-body: 17px;
+            --line-body: 1.9;
+            --max-width: 1200px;
+            --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background: var(--bg-deep);
+            color: var(--text-main);
+            font-size: var(--font-body);
+            line-height: var(--line-body);
+            overflow-x: hidden;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        /* ===== 粒子背景 ===== */
+        #particles-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        /* ===== 安全容器 ===== */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+        /* ===== 导航栏 ===== */
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(12, 21, 38, 0.88);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-light);
+            z-index: 1000;
+        }
+        .header-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            height: 66px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-menu a {
+            color: var(--text-sub);
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        /* 汉堡菜单 */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-main);
+            font-size: 24px;
+            cursor: pointer;
+        }
+        /* ===== Banner ===== */
+        .banner {
+            min-height: 65vh;
+            min-height: 600px;
+            min-height: max(600px, 65vh);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0 60px;
+            background: radial-gradient(ellipse at 20% 80%, rgba(79, 143, 247, 0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(245, 166, 35, 0.1) 0%, transparent 50%),
+                linear-gradient(180deg, #0e1a30 0%, #0c1526 100%);
+        }
+        .banner-glow {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            animation: glow-breathe 8s ease-in-out infinite alternate;
+        }
+        .banner-glow-1 {
+            width: 400px;
+            height: 400px;
+            background: rgba(79, 143, 247, 0.2);
+            top: -100px;
+            left: 10%;
+        }
+        .banner-glow-2 {
+            width: 300px;
+            height: 300px;
+            background: rgba(245, 166, 35, 0.15);
+            bottom: -60px;
+            right: 10%;
+            animation-delay: 2s;
+        }
+        @keyframes glow-breathe {
+            0% {
+                transform: scale(1) translateY(0);
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(1.25) translateY(-20px);
+                opacity: 1;
+            }
+        }
+        .banner-inner {
+            display: flex;
+            align-items: center;
+            gap: 48px;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            width: 100%;
+        }
+        .banner-left {
+            flex: 1;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 30px;
+            padding: 6px 18px;
+            font-size: 14px;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            backdrop-filter: blur(8px);
+        }
+        .banner-tag i {
+            color: var(--accent);
+            font-style: normal;
+        }
+        .banner h1 {
+            font-size: 44px;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #fff;
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+        }
+        .banner-desc {
+            color: #b0c4d8;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            max-width: 480px;
+        }
+        .banner-tags-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .banner-tags-group span {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid var(--border-light);
+            border-radius: 30px;
+            padding: 6px 16px;
+            font-size: 13px;
+            color: var(--text-sub);
+            backdrop-filter: blur(4px);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(79, 143, 247, 0.35);
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(79, 143, 247, 0.45);
+        }
+        .btn-outline {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-main);
+            border: 1px solid var(--border-light);
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-2px);
+        }
+        /* Banner 右栏 - 显示器窗口 */
+        .banner-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+        .monitor {
+            width: 100%;
+            max-width: 460px;
+            background: #0d1b2d;
+            border: 2px solid #1e3a5f;
+            border-radius: 16px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+            animation: monitor-float 6s ease-in-out infinite alternate;
+        }
+        @keyframes monitor-float {
+            0% {
+                transform: translateY(0);
+            }
+            100% {
+                transform: translateY(-12px);
+            }
+        }
+        .monitor-top {
+            background: #16233a;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .monitor-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .monitor-dot-red {
+            background: #ff5f57;
+        }
+        .monitor-dot-yellow {
+            background: #febc2e;
+        }
+        .monitor-dot-green {
+            background: #28c840;
+        }
+        .monitor-url {
+            flex: 1;
+            text-align: center;
+            font-size: 12px;
+            color: #7a8ea5;
+            background: #0d1b2d;
+            border-radius: 30px;
+            padding: 4px 12px;
+        }
+        .monitor-body {
+            display: flex;
+            padding: 20px;
+            gap: 16px;
+            min-height: 220px;
+        }
+        .monitor-col-left {
+            flex: 0.7;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding-top: 10px;
+        }
+        .monitor-product-icon {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .monitor-product-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: #fff;
+        }
+        .monitor-product-name {
+            font-size: 14px;
+            color: var(--text-main);
+            font-weight: 600;
+            text-align: center;
+        }
+        .monitor-col-mid {
+            flex: 1.2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .monitor-gauge {
+            position: relative;
+            width: 120px;
+            height: 120px;
+        }
+        .monitor-gauge svg {
+            width: 120px;
+            height: 120px;
+            transform: rotate(-90deg);
+        }
+        .monitor-gauge-bg {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.1);
+            stroke-width: 8;
+        }
+        .monitor-gauge-fill {
+            fill: none;
+            stroke: var(--primary);
+            stroke-width: 8;
+            stroke-linecap: round;
+            stroke-dasharray: 314;
+            stroke-dashoffset: 94;
+            animation: gauge-anim 2s ease-out;
+        }
+        @keyframes gauge-anim {
+            from {
+                stroke-dashoffset: 314;
+            }
+            to {
+                stroke-dashoffset: 94;
+            }
+        }
+        .monitor-gauge-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+        .monitor-gauge-text strong {
+            font-size: 28px;
+            color: var(--primary);
+            line-height: 1;
+        }
+        .monitor-gauge-text span {
+            display: block;
+            font-size: 11px;
+            color: var(--text-sub);
+        }
+        .monitor-col-right {
+            flex: 0.8;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 12px;
+            justify-content: center;
+        }
+        .monitor-stat {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 6px;
+        }
+        .monitor-stat .label {
+            color: var(--text-sub);
+        }
+        .monitor-stat .value {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+        /* ===== 模块通用标题 ===== */
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.3;
+        }
+        .section-title .subtitle {
+            color: var(--text-sub);
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .section-divider {
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 10px;
+            margin: 20px auto 0;
+        }
+        /* ===== 核心优势模块 ===== */
+        .advantage-section {
+            padding: 80px 0;
+            position: relative;
+            background: linear-gradient(180deg, var(--bg-deep) 0%, #0a1322 100%);
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-adv);
+            padding: 36px 32px;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            transition: var(--transition);
+            text-align: center;
+        }
+        .advantage-card:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-8px);
+            border-color: rgba(79, 143, 247, 0.5);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+        }
+        .advantage-icon {
+            width: 68px;
+            height: 68px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 22px;
+        }
+        .advantage-icon svg {
+            width: 32px;
+            height: 32px;
+            fill: #fff;
+        }
+        .advantage-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 10px;
+        }
+        .advantage-card p {
+            color: var(--text-sub);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        /* ===== 精选视频模块 ===== */
+        .video-section {
+            padding: 80px 0;
+            background: var(--bg-deep);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .video-card:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-6px);
+            border-color: rgba(79, 143, 247, 0.4);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+        }
+        .video-category {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(8px);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            z-index: 2;
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 54px;
+            height: 54px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s;
+            cursor: pointer;
+            z-index: 2;
+        }
+        .play-btn svg {
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+            margin-left: 4px;
+        }
+        .video-card:hover .play-btn {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.75);
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #fff;
+            z-index: 2;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-main);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 8px;
+        }
+        .video-desc {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+            min-height: 48px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-sub);
+            margin-bottom: 12px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 3px 12px;
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .tag-video {
+            background: var(--primary);
+            border-radius: 20px;
+            padding: 3px 12px;
+            font-size: 12px;
+            color: #fff;
+        }
+        /* ===== 相关资讯模块 ===== */
+        .news-section {
+            padding: 80px 0;
+            background: #0a1322;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-card);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 280px;
+            transition: var(--transition);
+        }
+        .news-card:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-6px);
+            border-color: rgba(79, 143, 247, 0.4);
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.3);
+        }
+        .news-date {
+            color: var(--primary);
+            font-size: 13px;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        .news-title {
+            color: var(--text-main);
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 12px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 50px;
+        }
+        .news-excerpt {
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-link {
+            color: var(--text-sub);
+            font-size: 14px;
+            margin-top: auto;
+            transition: color 0.3s;
+            display: inline-block;
+        }
+        .news-link:hover {
+            color: var(--primary);
+        }
+        /* ===== FAQ模块 ===== */
+        .faq-section {
+            padding: 80px 0;
+            background: var(--bg-deep);
+        }
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-card);
+            padding: 0 24px;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            background: var(--bg-card-hover);
+            border-color: rgba(79, 143, 247, 0.3);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 0;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 20px;
+            width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-question h3 {
+            color: var(--primary);
+            font-size: 18px;
+            font-weight: 700;
+            flex: 1;
+            line-height: 1.4;
+        }
+        .faq-toggle-icon {
+            color: var(--text-sub);
+            font-size: 14px;
+            transition: transform 0.3s;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.3s ease;
+            padding: 0;
+        }
+        .faq-item.active .faq-toggle-icon {
+            transform: rotate(45deg);
+        }
+        .faq-item.active .faq-answer {
+            max-height: 800px;
+            padding-bottom: 24px;
+        }
+        .faq-answer ul {
+            padding-left: 20px;
+            list-style: disc;
+            color: var(--text-sub);
+            font-size: 15px;
+            line-height: 1.9;
+        }
+        .faq-answer li {
+            margin-bottom: 6px;
+        }
+        /* ===== 评论模块 ===== */
+        .comment-section {
+            padding: 80px 0;
+            background: #0a1322;
+        }
+        .comment-container {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 32px;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-card);
+            padding: 40px;
+        }
+        .comment-form-wrap {
+            padding: 24px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-card);
+        }
+        .comment-form-wrap h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: var(--text-main);
+        }
+        .comment-form input,
+        .comment-form textarea {
+            width: 100%;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            color: var(--text-main);
+            font-size: 15px;
+            margin-bottom: 16px;
+            outline: none;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+        .comment-form input:focus,
+        .comment-form textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form textarea {
+            min-height: 120px;
+            resize: vertical;
+            line-height: 1.7;
+        }
+        .comment-submit {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .comment-submit:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        .comment-list-wrap {
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+        .comment-list-wrap::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list-wrap::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+        }
+        .comment-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .comment-item {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-light);
+            border-radius: 14px;
+            padding: 16px;
+        }
+        .comment-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .comment-nickname {
+            font-weight: 600;
+            color: var(--text-main);
+            font-size: 14px;
+            flex: 1;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-sub);
+        }
+        .comment-tag-row {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .comment-tag {
+            font-size: 11px;
+            padding: 2px 8px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-sub);
+        }
+        .comment-content {
+            color: var(--text-main);
+            font-size: 15px;
+            line-height: 1.75;
+            margin-bottom: 10px;
+        }
+        .comment-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .comment-reply-btn {
+            font-size: 13px;
+            color: var(--text-sub);
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        .comment-reply-btn:hover {
+            color: var(--primary);
+        }
+        .comment-stats {
+            display: flex;
+            gap: 14px;
+            font-size: 13px;
+            color: var(--text-sub);
+        }
+        .comment-stats i {
+            margin-right: 4px;
+        }
+        .comment-more-hint {
+            text-align: center;
+            padding: 20px 0 0;
+            color: var(--text-sub);
+            font-size: 14px;
+        }
+        .comment-more-hint i {
+            display: block;
+            margin-top: 4px;
+            color: var(--primary);
+            font-size: 18px;
+            animation: bounce-arrow 1.5s infinite;
+        }
+        @keyframes bounce-arrow {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(6px);
+            }
+        }
+        /* ===== 页脚 ===== */
+        .site-footer {
+            background: #0a101d;
+            border-top: 1px solid var(--border-light);
+            padding: 40px 0;
+            text-align: center;
+        }
+        .footer-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .footer-copyright {
+            color: var(--text-sub);
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+        .footer-disclaimer {
+            color: rgba(148, 163, 184, 0.7);
+            font-size: 13px;
+            line-height: 1.7;
+        }
+        /* ===== 响应式 ===== */
+        @media (max-width: 992px) {
+            .banner-inner {
+                flex-direction: column;
+                gap: 40px;
+                padding-top: 40px;
+            }
+            .banner-right {
+                justify-content: center;
+            }
+            .monitor {
+                max-width: 100%;
+            }
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 640px) {
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                background: var(--bg-deep);
+                position: absolute;
+                top: 66px;
+                left: 0;
+                width: 100%;
+                padding: 20px;
+                gap: 20px;
+                border-bottom: 1px solid var(--border-light);
+            }
+            .nav-menu.active {
+                display: flex;
+            }
+            .menu-toggle {
+                display: block;
+            }
+            .banner h1 {
+                font-size: 32px;
+            }
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-title h2 {
+                font-size: 28px;
+            }
+            .monitor-body {
+                padding: 14px;
+            }
+            .monitor-col-left {
+                display: none;
+            }
+            .comment-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 粒子背景画布 -->
+    <canvas id="particles-canvas"></canvas>
+    <!-- ===== 固定导航栏 ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M3 9h18" stroke="#fff" stroke-width="2"/><circle cx="8" cy="16" r="2" fill="#fff"/></svg>
+                </div>
+                <span class="logo-text">快播怎么</span>
+            </div>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#section-advantage">核心优势</a></li>
+                    <li><a href="#section-video">精选视频</a></li>
+                    <li><a href="#section-news">相关资讯</a></li>
+                    <li><a href="#section-faq">常见问题</a></li>
+                    <li><a href="#section-comment">留言评论</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="菜单">☰</button>
+        </div>
+    </header>
+    <!-- ===== 首屏Banner ===== -->
+    <section class="banner">
+        <div class="banner-glow banner-glow-1"></div>
+        <div class="banner-glow banner-glow-2"></div>
+        <div class="container">
+            <div class="banner-inner">
+                <div class="banner-left">
+                    <div class="banner-tag"><i>⚡</i> 体育直播 · 立即观看</div>
+                    <h1>快播怎么<br>高清体育赛事直播</h1>
+                    <p class="banner-desc">NBA、足球、CBA等全球热门赛事，实时比分、专业解说、多视角切换，尽在快播怎么。</p>
+                    <div class="banner-tags-group">
+                        <span>NBA直播</span>
+                        <span>足球直播</span>
+                        <span>CBA直播</span>
+                        <span>电竞</span>
+                        <span>网球</span>
+                    </div>
+                    <div class="banner-btns">
+                        <button class="btn-primary">进入直播间</button>
+                        <button class="btn-outline">查看赛事表</button>
+                    </div>
+                </div>
+                <div class="banner-right">
+                    <div class="monitor">
+                        <div class="monitor-top">
+                            <span class="monitor-dot monitor-dot-red"></span>
+                            <span class="monitor-dot monitor-dot-yellow"></span>
+                            <span class="monitor-dot monitor-dot-green"></span>
+                            <span class="monitor-url">live.cctv5.com</span>
+                        </div>
+                        <div class="monitor-body">
+                            <div class="monitor-col-left">
+                                <div class="monitor-product-icon">
+                                    <svg viewBox="0 0 24 24"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4" stroke="#fff" stroke-width="2"/></svg>
+                                </div>
+                                <span class="monitor-product-name">cctv5<br>直播</span>
+                            </div>
+                            <div class="monitor-col-mid">
+                                <div class="monitor-gauge">
+                                    <svg viewBox="0 0 120 120">
+                                        <circle class="monitor-gauge-bg" cx="60" cy="60" r="50"/>
+                                        <circle class="monitor-gauge-fill" cx="60" cy="60" r="50" style="stroke-dasharray:314;stroke-dashoffset:94;"/>
+                                    </svg>
+                                    <div class="monitor-gauge-text">
+                                        <strong>72%</strong>
+                                        <span>命中率</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="monitor-col-right">
+                                <div class="monitor-stat"><span class="label">在线人数</span><span class="value">23.7万</span></div>
+                                <div class="monitor-stat"><span class="label">今日赛事</span><span class="value">12场</span></div>
+                                <div class="monitor-stat"><span class="label">直播信号</span><span class="value">极速</span></div>
+                                <div class="monitor-stat"><span class="label">官方源</span><span class="value">稳定</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 核心优势模块 ===== -->
+    <section class="advantage-section" id="section-advantage">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心优势</h2>
+                <p class="subtitle">打造极致观赛体验</p>
+                <span class="section-divider"></span>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M2 6h20v12H2z"/><path d="M8 4h8v2H8zM12 15l4-3-4-3z"/></svg></div>
+                    <h3>高清流畅</h3>
+                    <p>支持4K/1080P超清画质，智能码率调节，低延迟播放引擎，告别卡顿。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M12 2a6 6 0 0 0-6 6c0 4-6 6-6 10h24c0-4-6-6-6-10a6 6 0 0 0-6-6z"/></svg></div>
+                    <h3>全端覆盖</h3>
+                    <p>手机、平板、电脑、智能电视多端同步，随时随地打开即看，无缝切换。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M12 2c1.5 3 4 5 7 5 0 8-3 12-7 15-4-3-7-7-7-15 3 0 5.5-2 7-5z"/></svg></div>
+                    <div><h3>实时比分</h3>
+                    <p>毫秒级数据同步，比分、统计、动画直播全维度覆盖，看得更明白。</p></div>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14l4 4V4a2 2 0 0 0-2-2z"/></svg></div>
+                    <h3>专业解说</h3>
+                    <p>前职业球员、资深评论员深度解读，战术分析+趣味互动，比赛更精彩。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1 6h2v2h-2zm0 4h2v6h-2z"/></svg></div>
+                    <h3>赛事回放</h3>
+                    <p>错过直播不用愁，全场回放+高光集锦一网打尽，支持慢放逐帧分析。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><svg viewBox="0 0 24 24"><path d="M21 6c0-1-1-2-2-2H5C4 4 3 5 3 6v12c0 1 1 2 2 2h14c1 0 2-1 2-2V6z"/><path d="M8 10l4 3 4-3"/></svg></div>
+                    <h3>智能推荐</h3>
+                    <p>基于AI兴趣模型，个性化推荐你喜欢的赛事和球队，发现更多精彩。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 精选视频模块 ===== -->
+    <section class="video-section" id="section-video">
+        <div class="container">
+            <div class="section-title">
+                <h2>精选<span style="color:var(--primary)">视频</span></h2>
+                <p class="subtitle">今日最热赛场时刻</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#1e3a5f,#3b6ea5);">
+                        <span class="video-category">🏀 NBA</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                        <span class="video-duration">2:15:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">湖人vs勇士 全场回放</h3>
+                        <p class="video-desc">詹姆斯39分大爆发，库里空砍32分，湖人主场险胜勇士。</p>
+                        <div class="video-meta"><span>🔥 128.6万</span><span>👍 3.2万</span></div>
+                        <div class="video-tags"><span class="tag-video">热门</span><span class="tag">NBA</span><span class="tag">全场回放</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#0f4c75,#1b8a59);">
+                        <span class="video-category">⚽ 欧冠</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                        <span class="video-duration">0:18:22</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">皇马vs曼城 精彩集锦</h3>
+                        <p class="video-desc">贝林厄姆梅开二度，欧冠经典对决5球大战。</p>
+                        <div class="video-meta"><span>🔥 98.2万</span><span>👍 2.8万</span></div>
+                        <div class="video-tags"><span class="tag-video">欧冠</span><span class="tag">集锦</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#5c2d91,#e91e63);">
+                        <span class="video-category">🏀 CBA</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                        <span class="video-duration">2:01:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">广东vs辽宁 焦点战</h3>
+                        <p class="video-desc">赵继伟关键三分，辽宁客场逆转广东，央视5套直播。</p>
+                        <div class="video-meta"><span>🔥 76.3万</span><span>👍 1.9万</span></div>
+                        <div class="video-tags"><span class="tag-video">CBA</span><span class="tag">焦点战</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#7b2f2f,#d35400);">
+                        <span class="video-category">⚽ 英超</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                        <span class="video-duration">1:56:18</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">曼联vs利物浦 双红会</h3>
+                        <p class="video-desc">B费世界波破门，利物浦客场3-2双红会经典。</p>
+                        <div class="video-meta"><span>🔥 156.4万</span><span>👍 4.1万</span></div>
+                        <div class="video-tags"><span class="tag-video">英超</span><span class="tag">双红会</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#2c3e50,#27ae60);">
+                        <span class="video-category">🎾 网球</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                        <span class="video-duration">3:02:11</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">德约科维奇大满贯决赛</h3>
+                        <p class="video-desc">德约五盘逆转阿尔卡拉斯，第24座大满贯加冕。</p>
+                        <div class="video-meta"><span>🔥 65.7万</span><span>👍 1.5万</span></div>
+                        <div class="video-tags"><span class="tag">网球</span><span class="tag">决赛</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#16a085,#f39c12);">
+                        <span class="video-category">🏓 乒乓球</span>
+                        <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                        <span class="video-duration">1:22:40</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">世界杯半决赛 王楚钦vs张本</h3>
+                        <p class="video-desc">王楚钦4-2力克张本智和，晋级决赛冲击冠军。</p>
+                        <div class="video-meta"><span>🔥 54.2万</span><span>👍 1.2万</span></div>
+                        <div class="video-tags"><span class="tag">乒乓球</span><span class="tag">世界杯</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 相关资讯模块 ===== -->
+    <section class="news-section" id="section-news">
+        <div class="container">
+            <div class="section-title">
+                <h2>相关资讯</h2>
+                <p class="subtitle">了解最新赛事动态</p>
+                <span class="section-divider"></span>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <span class="news-date">2026-01-16</span>
+                    <h3 class="news-title">快播怎么全新版本正式上线 界面交互全面升级</h3>
+                    <p class="news-excerpt">新版本采用全新视觉设计，优化直播加载速度，新增多视角切换功能，为球迷带来更沉浸的观赛体验。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-01-14</span>
+                    <h3 class="news-title">NBA新赛季赛程公布 湖人勇士揭幕战对决</h3>
+                    <p class="news-excerpt">NBA官方公布2026年新赛季完整赛程，揭幕战将由湖人对阵勇士，圣诞大战名单同步揭晓。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-01-12</span>
+                    <h3 class="news-title">国足最新集训名单出炉 多名归化球员入选</h3>
+                    <p class="news-excerpt">中国男足公布新一期集训大名单，武磊领衔，多名归化球员获征召，备战世界杯预选赛。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-01-10</span>
+                    <h3 class="news-title">欧冠抽签结果揭晓 皇马遭遇拜仁死磕</h3>
+                    <p class="news-excerpt">欧冠八强抽签出炉，皇马与拜仁提前相遇，曼城对阵国米，上半区堪称死亡半区。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-01-08</span>
+                    <h3 class="news-title">快播怎么独家签约知名解说员 专业阵容再升级</h3>
+                    <p class="news-excerpt">平台正式宣布与前央视体育解说员签约，将在2026年新赛季为球迷带来更专业的赛事解说。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+                <div class="news-card">
+                    <span class="news-date">2026-01-06</span>
+                    <h3 class="news-title">2026世界杯亚洲区预选赛 国足赛程公布</h3>
+                    <p class="news-excerpt">世界杯亚洲区预选赛12强赛赛程确定，国足将于3月份坐镇主场迎战日本队。</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 常见问题FAQ模块 ===== -->
+    <section class="faq-section" id="section-faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>常见问题</h2>
+                <p class="subtitle">你想知道的都在这里</p>
+            </div>
+            <div class="faq-list" id="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h3>快播怎么平台上的NBA直播是否免费观看？</h3>
+                        <span class="faq-toggle-icon">✦</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>NBA常规赛、季后赛大部分场次可免费观看直播</li>
+                            <li>总决赛等顶级热门场次可能需要会员权限</li>
+                            <li>新用户注册即赠送3张观赛券，可兑换付费场次</li>
+                            <li>每日签到可累积兑换免费观赛时长</li>
+                            <li>每场比赛提供5分钟高清试看片段供用户体验</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h3>快播怎么支持哪些主流赛事直播？</h3>
+                        <span class="faq-toggle-icon">✦</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>篮球赛事：NBA、CBA、欧洲篮球联赛</li>
+                            <li>足球赛事：英超、西甲、欧冠、中超、世界杯预选赛</li>
+                            <li>小球赛事：澳网、温网、乒乓球世界杯、羽毛球公开赛</li>
+                            <li>其他赛事：F1赛车、斯诺克、高尔夫大满贯</li>
+                            <li>电竞直播：英雄联盟、DOTA2、CS2全球总决赛</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h3>如何在快播怎么上预约心仪的比赛？</h3>
+                        <span class="faq-toggle-icon">✦</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>登录账号后进入赛事详情页，点击"预约直播"按钮</li>
+                            <li>比赛开始前30分钟系统会自动推送开赛提醒</li>
+                            <li>预约成功后可在"我的预约"列表统一管理</li>
+                            <li>支持预约未来7天内全部已公布赛程的比赛</li>
+                            <li>预约功能免费使用，无任何限制</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h3>快播怎么画质不清晰怎么调整？</h3>
+                        <span class="faq-toggle-icon">✦</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>点击播放器右下角"清晰度"按钮，选择1080P或4K</li>
+                            <li>开启"智能码率"功能，系统自动匹配最佳画质</li>
+                            <li>检查自身网络带宽，低于10Mbps建议切换至高清</li>
+                            <li>尝试切换备选直播线路，避免源服务器波动</li>
+                            <li>清除浏览器缓存后重新加载页面可提升播放稳定性</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h3>快播怎么有没有手机客户端App？</h3>
+                        <span class="faq-toggle-icon">✦</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>支持iOS和Android双平台，可在官方应用商店下载</li>
+                            <li>App版支持手机投屏至智能电视、电视盒子</li>
+                            <li>内置桌面比分挂件，实时展示比赛动态</li>
+                            <li>App与网页版账号数据完全互通，观看记录同步</li>
+                            <li>Android版提供历史版本下载，兼容旧设备</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h3>快播怎么的赛事回放在哪里可以找到？</h3>
+                        <span class="faq-toggle-icon">✦</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>进入赛事详情页点击"回放"标签，选择对应场次</li>
+                            <li>频道页进行分类筛选：全场回放、精华集锦、五佳球</li>
+                            <li>支持按日期、联赛、球队多维度搜索回放内容</li>
+                            <li>视频会员可观看完整版回放，免费用户限时观看集锦</li>
+                            <li>回放内容在赛后60分钟内完成上传，支持倍速播放</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 评论留言模块 ===== -->
+    <section class="comment-section" id="section-comment">
+        <div class="container">
+            <div class="section-title">
+                <h2>球迷留言</h2>
+                <p class="subtitle">分享你的观赛感受，与千万球迷一起互动</p>
+                <span class="section-divider"></span>
+            </div>
+            <div class="comment-container">
+                <!-- 左：发布留言表单 -->
+                <div class="comment-form-wrap">
+                    <h3>发布评论</h3>
+                    <div class="comment-form">
+                        <input type="text" placeholder="你的昵称" maxlength="20">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="comment-submit"><span>↑</span> 发布留言</button>
+                    </div>
+                </div>
+                <!-- 右：历史评论列表 -->
+                <div class="comment-list-wrap">
+                    <div class="comment-list" id="comment-list">
+                        <!-- JS动态生成-->
+                    </div>
+                    <div class="comment-more-hint">下滑查看更多留言 <i>↓</i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 页脚版权 ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copyright">© 2026 快播怎么 版权所有</p>
+            <p class="footer-disclaimer">本平台所有内容仅供个人学习交流，不构成任何商业建议。如有版权问题，请及时联系我们。</p>
+        </div>
+    </footer>
+    <!-- 结构化数据 JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "快播怎么平台上的NBA直播是否免费观看？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "NBA常规赛、季后赛大部分场次免费观看，总决赛等热场次可能需要会员，新用户注册送观赛券。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "快播怎么支持哪些主流赛事直播？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "支持NBA、CBA、英超、西甲、欧冠、中超等篮球足球赛事，以及网球、乒乓球、F1、电竞等。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "如何在快播怎么上预约心仪的比赛？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "登录后进入赛事详情页点击预约直播按钮，比赛开始前30分钟推送提醒，支持预约7天内赛事。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "快播怎么画质不清晰怎么调整？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "点击播放器清晰度按钮选择1080P或4K，可开启智能码率自适应，或切换备用直播线路。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "快播怎么有没有手机客户端App？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "支持iOS和Android双平台，可在应用商店下载，支持手机投屏、桌面比分挂件、账号全端同步。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "快播怎么的赛事回放在哪里可以找到？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "进入赛事详情页点击回放标签，或通过频道页回放分类查找，支持多维筛选，会员可观看完整版。"
+                }
+            }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "湖人vs勇士 全场回放",
+        "description": "詹姆斯39分大爆发，库里空砍32分，湖人主场险胜勇士。",
+        "thumbnailUrl": "https://example.com/thumb/lakers-vs-warriors.jpg",
+        "uploadDate": "2026-01-16T09:30:00+08:00",
+        "contentUrl": "https://live.cctv5.com/video/2026/0116/lakers-warriors",
+        "duration": "PT2H15M30S"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "快播怎么全新版本正式上线 界面交互全面升级",
+        "datePublished": "2026-01-16T10:00:00+08:00",
+        "author": {
+            "@type": "Organization",
+            "name": "快播怎么"
+        },
+        "description": "新版本采用全新视觉设计，优化直播加载速度，新增多视角切换功能。"
+    }
+    </script>
+    <!-- 自定义JavaScript -->
+    <script>
+        /* ===== 粒子背景 ===== */
+        (function() {
+            const canvas = document.getElementById('particles-canvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            let W, H;
+            function resize() {
+                W = canvas.width = window.innerWidth;
+                H = canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resize);
+            resize();
+            const PARTICLE_COUNT = 40;
+            const colors = ['4f8ff7', 'f5a623', 'ffffff'];
+            function init() {
+                particles = [];
+                for (let i = 0; i < PARTICLE_COUNT; i++) {
+                    particles.push({
+                        x: Math.random() * W,
+                        y: Math.random() * H,
+                        r: Math.random() * 2 + 0.5,
+                        vx: (Math.random() - 0.5) * 0.3,
+                        vy: (Math.random() - 0.5) * 0.3,
+                        color: colors[Math.floor(Math.random() * colors.length)],
+                        alpha: Math.random() * 0.4 + 0.1
+                    });
+                }
+            }
+            init();
+            function draw() {
+                ctx.clearRect(0, 0, W, H);
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > W) p.vx *= -1;
+                    if (p.y < 0 || p.y > H) p.vy *= -1;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(${parseInt(p.color.substring(0,2),16)},${parseInt(p.color.substring(2,4),16)},${parseInt(p.color.substring(4,6),16)},${p.alpha})`;
+                    ctx.fill();
+                });
+                // 连线
+                for (let i = 0; i < particles.length; i++) {
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 150) {
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(79,143,247,${0.08 * (1 - dist / 150)})`;
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(draw);
+            }
+            draw();
+        })();
+        /* ===== 导航栏菜单 ===== */
+        document.addEventListener('DOMContentLoaded', function() {
+            const toggle = document.getElementById('menu-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            toggle.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+            });
+        });
+        /* ===== FAQ 手风琴 ===== */
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', function() {
+                const item = this.parentElement;
+                const isActive = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        /* ===== 动态生成评论 ===== */
+        document.addEventListener('DOMContentLoaded', function() {
+            const commentList = document.getElementById('comment-list');
+            if (!commentList) return;
+            const nicknames = [
+                '篮球小子', '足球达人', '熬夜看球君', '巅峰球迷', 'CCTV5老粉', '三分雨', '观赛不夜城',
+                '板凳匪徒', '最强绿叶', '越位王', '中场指挥官', '绝杀时刻', '灌篮高手', '追梦少年',
+                '球场老炮', '新球迷小张', '铁杆蓝军', '银河战舰粉', '红魔不哭', '尤文蒂尼',
+                '北看台之魂', '南看台之声', '樱桃小丸子酱', '最爱小蜘蛛', '梅西铁粉', 'C罗美斯',
+                '大空翼', '篮球火', '樱木花道', '流川枫', '三井寿', '赤木刚宪', '宫城良田',
+                '教练我想打球', '无兄弟不篮球', '篮球是圆的', '左手右手一个慢动作', '三分线外',
+                '底角抽烟', '运球大师', '全场紧逼', '越位陷阱', '角球战术', '头球攻门',
+                '世界波制造机', '金球奖得主', '帽子戏法', '梅开二度', '替补奇兵', '数据控老李'
+            ];
+            const tagsPool = ['热议', '理性', '热门', '观点', '精彩', '讨论', '催更', '好评'];
+            const tagIcons = {
+                '热议': '🔥',
+                '理性': '📊',
+                '热门': '⭐',
+                '观点': '💡',
+                '精彩': '✨',
+                '讨论': '💬',
+                '催更': '⏰',
+                '好评': '👍'
+            };
+            const contents = [
+                '快播怎么的NBA直播太清晰了，湖人球迷狂喜！',
+                '解说老师分析得很到位，听得好过瘾。',
+                '希望增加更多CBA场次直播，支持中国篮球！',
+                '投屏到电视上看球，画面太爽了。',
+                '最近直播卡顿有点频繁，其他方面都不错。',
+                '这个平台比某鱼好用多了，界面干净。',
+                '什么时候能安排一下女足世界杯的直播？',
+                '平台上的集锦更新够快，中午比赛下午就有回放。',
+                '会员价格有点小贵，但画质值得。',
+                '快播怎么的弹幕氛围很好，没有太多喷子。',
+                '希望增加多语言解说选项，英文解说更带劲。',
+                '欧洲杯期间我每天都在这里熬夜看球。',
+                '智能推荐很懂我，推的比赛都是我关注的。',
+                '就是喜欢这里的无广告直播，特别清爽。',
+                'F1直播质量出乎意料地好，镜头切换很专业。',
+                '手机端比电脑端体验还好些，赞一个。',
+                '求签下更多英超直播场次，周末需要英超续命。',
+                '比分更新很及时，数据没延迟。',
+                '有些老比赛的录像能整理个专题吗？',
+                '平台客服解决问题很快，昨天反馈今天就好。',
+                '推荐给同事了，大家都说好。',
+                '晚上看重播经常看到睡着，画质太好了哈哈。',
+                '希望增加一些纪录片内容，比如冠军之路之类。',
+                '视频页面的UI设计很现代，看着舒服。',
+                '直播信号源稳定，不会再看一半掉线了。',
+                '请问什么时候有奥运会预选赛的直播？',
+                '这里是网球爱好者的天堂，大满贯都全。',
+                '希望弹幕能加个屏蔽关键词功能。',
+                '比赛日打开快播怎么已经成习惯了。',
+                '周末连着看两场赛事直播，太幸福了。',
+                '回放功能很强大，能自由拖动进度条。',
+                '球员数据统计很详细，看球更有深度了。',
+                '期待篮球世界杯的直播！',
+                '平台里的球迷都很友善，讨论氛围好。',
+                '每日签到送观赛券这个设计很贴心。',
+                '对比了几家直播平台，还是这里最稳定。',
+                '建议增加语音聊球功能，边看边聊更热闹。',
+                '直播间的弹幕比比赛还精彩哈哈。',
+                '支持自定义清晰度真的很好，省流量。',
+                '我觉得VR直播可以安排一下了。',
+                '苹果手机投屏特别方便，大屏看球太舒服。',
+                '祝快播怎么越办越好！',
+                '这里的足球解说很有激情，我喜欢！',
+                '希望增加一些草根赛事直播，更接地气。',
+                '什么时候有奥运频道？期待！',
+                '最近更新频率变高了，看到新功能了。',
+                '以前用别的应用，现在只认快播怎么了。',
+                '深夜看比赛开弹幕真的快乐。',
+                '希望支持更多海外赛事的版权直播。',
+                '平台做得不错，要给产品经理加鸡腿。'
+            ];
+            // 生成随机时间（近30天）
+            function randomTime() {
+                const now = new Date('2026-01-16T12:00:00');
+                const days = Math.floor(Math.random() * 30);
+                const hours = Math.floor(Math.random() * 24);
+                const mins = Math.floor(Math.random() * 60);
+                const d = new Date(now - days * 86400000 - hours * 3600000 - mins * 60000);
+                const pad = n => n < 10 ? '0' + n : n;
+                return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+            }
+            // 生成评论数据
+            const comments = [];
+            for (let i = 0; i < 50; i++) {
+                const nick = nicknames[i % nicknames.length];
+                const tag = tagsPool[Math.floor(Math.random() * tagsPool.length)];
+                const content = contents[i % contents.length];
+                const likes = Math.floor(Math.random() * 1000);
+                const replies = Math.floor(Math.random() * 50);
+                const time = randomTime();
+                const avatarChar = nick.charAt(0).toUpperCase();
+                const hue = (i * 47) % 360;
+                comments.push({ nick, tag, content, likes, replies, time, avatarChar, hue });
+            }
+            // 按时间降序排序
+            comments.sort((a, b) => b.time.localeCompare(a.time));
+            // 渲染评论
+            let html = '';
+            comments.forEach((c, idx) => {
+                html += `
+                <div class="comment-item">
+                    <div class="comment-head">
+                        <div class="comment-avatar" style="background:linear-gradient(135deg,hsl(${c.hue},70%,60%),hsl(${c.hue},80%,40%));">${c.avatarChar}</div>
+                        <span class="comment-nickname">${c.nick}</span>
+                        <span class="comment-time">${c.time}</span>
+                    </div>
+                    <div class="comment-tag-row">
+                        <span class="comment-tag">${tagIcons[c.tag]} ${c.tag}</span>
+                    </div>
+                    <p class="comment-content">${c.content}</p>
+                    <div class="comment-footer">
+                        <span class="comment-reply-btn">💬 回复</span>
+                        <div class="comment-stats">
+                            <span>👍 ${c.likes}</span>
+                            <span>💬 ${c.replies}</span>
+                        </div>
+                    </div>
+                </div>`;
+            });
+            commentList.innerHTML = html;
+        });
+    </script>
+</body>
+</html>
